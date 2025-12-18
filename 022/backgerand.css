@@ -1,0 +1,9 @@
+body{
+    background-image: url(img/Images-Website-Background.kkjk_1652276869.jpg);
+    background-size: cover;
+    background-repeat: repeat;
+    background-position: center;
+}
+input:focus{
+    background-color: silver;
+}
